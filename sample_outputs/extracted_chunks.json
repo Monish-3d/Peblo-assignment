@@ -1,0 +1,18 @@
+[
+  {
+    "source_id": "SRC_A1B2C3D4",
+    "chunk_id": "SRC_A1B2C3D4_CH_001",
+    "grade": 1,
+    "subject": "Math",
+    "topic": "Shapes and Sides",
+    "text": "A triangle has three sides and three corners. A square has four equal sides. A circle has no corners and is perfectly round. Shapes can be found everywhere around us — in windows, wheels, and books."
+  },
+  {
+    "source_id": "SRC_A1B2C3D4",
+    "chunk_id": "SRC_A1B2C3D4_CH_002",
+    "grade": 1,
+    "subject": "Math",
+    "topic": "Counting Numbers",
+    "text": "We can count from 1 to 10. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. After 10 comes 11, 12, and so on. Counting helps us know how many objects we have."
+  }
+]

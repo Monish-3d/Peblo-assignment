@@ -1,0 +1,38 @@
+[
+  {
+    "question_id": "Q_3F8A12BC90",
+    "question": "How many sides does a triangle have?",
+    "type": "MCQ",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3",
+    "difficulty": "easy",
+    "subject": "Math",
+    "topic": "Shapes and Sides",
+    "grade": 1,
+    "source_chunk_id": "SRC_A1B2C3D4_CH_001"
+  },
+  {
+    "question_id": "Q_9D1E45FC72",
+    "question": "A square has four equal sides.",
+    "type": "TrueFalse",
+    "options": ["True", "False"],
+    "answer": "True",
+    "difficulty": "easy",
+    "subject": "Math",
+    "topic": "Shapes and Sides",
+    "grade": 1,
+    "source_chunk_id": "SRC_A1B2C3D4_CH_001"
+  },
+  {
+    "question_id": "Q_7C2A89DE14",
+    "question": "A ___ has no corners and is perfectly round.",
+    "type": "FillBlank",
+    "options": null,
+    "answer": "circle",
+    "difficulty": "medium",
+    "subject": "Math",
+    "topic": "Shapes and Sides",
+    "grade": 1,
+    "source_chunk_id": "SRC_A1B2C3D4_CH_001"
+  }
+]
